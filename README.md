@@ -1,17 +1,16 @@
 # ArtBook
 
-Дипломная работа (2023 год)
+University graduation project (2023).
 
-Социальная сеть для цифровых художников, где есть возможность создать портфолио работ и получать обратную связь.
+A social network for digital artists to build a portfolio of their work and receive feedback.
 
-Реализовано:
-- лайки,
-- комментарии,
-- подписки,
-- чат,
-- админская панель,
-- страница профиля пользователя,
-- лента, где появляются посты от подписок
-- посты можно фильтровать и искать.
+Features:
+- Likes and comments
+- User subscriptions
+- Chat
+- Admin panel
+- User profile pages
+- A feed featuring posts from followed users
+- Post filtering and search
 
-Основной стек: ASP.Net MVC с применением Ajax, Blazor Pages, JavaScript/HTML/CSS, MS Sql
+Tech stack: ASP.NET Core MVC (.NET 6), Razor views, AJAX, JavaScript, HTML, CSS, Entity Framework Core, and Microsoft SQL Server.
